@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>vamos a mostrarte algo</h3>
+    <h3>ves la siguiente tarjeta</h3>
+
+    <div class="card-container">
+      <div class="card" id="card">
+        <div class="front">
+          <h2>Frente</h2>
+          <p>Dame click!</p>
+        </div>
+        <div class="back">
+          <h2>Reverso</h2>
+          <p>Bien hecho!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="replicate-section">
+      <h3>vamos a replicarla</h3>
+      <label for="card-replic-number">cuantas tarjetas quieres hacer</label>
+      <input type="text" id="card-replic-number" placeholder="cantidad" />
+      <button id="create-card-button">Crear Tarjetas</button>
+    </div>
+
+    <div class="cards-grid" id="cards-grid"></div>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
